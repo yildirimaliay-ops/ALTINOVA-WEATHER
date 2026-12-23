@@ -1,0 +1,6 @@
+{
+  "name": "Altınova Rüzgar",
+  "description": "Yalova Altınova Tersaneler Bölgesi canlı rüzgar yönü, hızı (knot), harita ve 15 knot üzeri fırtına ihbar uygulaması",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
