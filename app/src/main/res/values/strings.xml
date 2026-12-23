@@ -1,0 +1,57 @@
+<resources>
+    <string name="app_name">Altınova Rüzgar</string>
+    <string name="region_subtitle">Yalova Tersaneler Bölgesi</string>
+    <string name="notification_channel_name">Fırtına İhbarları</string>
+    <string name="notification_channel_desc">Rüzgar hızı belirlenen knot eşiğini (varsayılan 15 ktn) aştığında yüksek öncelikli fırtına ihbarı gönderir.</string>
+
+    <string name="nav_live">Canlı</string>
+    <string name="nav_map">Harita</string>
+    <string name="nav_forecast">Tahmin</string>
+    <string name="nav_settings">Ayarlar</string>
+
+    <string name="status_storm_active">FIRTINA İHBARI</string>
+    <string name="status_caution">DİKKAT</string>
+    <string name="status_calm">NORMAL</string>
+
+    <string name="refresh">Yenile</string>
+    <string name="retry">Tekrar Dene</string>
+    <string name="loading_wind_data">Yalova tersaneler bölgesi canlı rüzgar verisi alınıyor…</string>
+    <string name="error_network_title">Canlı veri alınamadı</string>
+    <string name="error_network_subtitle">İnternet bağlantınızı kontrol edip tekrar deneyin.</string>
+
+    <string name="label_gust">HAMLE</string>
+    <string name="label_beaufort">BOFOR</string>
+    <string name="label_pressure">BASINÇ</string>
+    <string name="label_temp_humidity">SICAKLIK / NEM</string>
+    <string name="label_unit_knot">ktn</string>
+    <string name="label_direction_from">Geliş Yönü</string>
+    <string name="label_updated_at">Son ölçüm</string>
+    <string name="label_shipyard_stations">Tersane İstasyonları</string>
+    <string name="label_next_24h_peak">24 Saatlik Zirve Tahmini</string>
+    <string name="label_open_map">Haritada Gör</string>
+
+    <string name="map_center_action">Tersanelere Odakla</string>
+    <string name="map_zoom_in">Yakınlaştır</string>
+    <string name="map_zoom_out">Uzaklaştır</string>
+    <string name="map_legend_title">Harita Rüzgar Ölçeği</string>
+
+    <string name="forecast_title">24 Saatlik Rüzgar &amp; Hamle</string>
+    <string name="forecast_subtitle">Saatlik tahmin ve fırtına eşiği analizi</string>
+    <string name="forecast_storm_hours">Fırtına Riskli Saatler</string>
+    <string name="forecast_no_storm">Önümüzdeki 24 saatte eşik üstü fırtına beklenmiyor.</string>
+
+    <string name="settings_title">İhbar ve Görünüm Ayarları</string>
+    <string name="settings_threshold_title">Fırtına İhbar Eşiği</string>
+    <string name="settings_threshold_desc">Rüzgar bu hızı geçtiğinde fırtına uyarısı ve bildirim verilir.</string>
+    <string name="settings_notifications_title">Fırtına Bildirimleri</string>
+    <string name="settings_notifications_desc">Eşik aşıldığında sesli ve titreşimli Android bildirimi gönder.</string>
+    <string name="settings_gust_alert_title">Hamle (Gust) Uyarısı Dahil</string>
+    <string name="settings_gust_alert_desc">Ani hamle hızı eşiği geçtiğinde de fırtına ihbarı üret.</string>
+    <string name="settings_dark_theme_title">Koyu Denizci Teması</string>
+    <string name="settings_dark_theme_desc">Gece nöbeti ve tersane köprüüstü için yüksek kontrastlı koyu tema.</string>
+    <string name="settings_refresh_title">Otomatik Yenileme Aralığı</string>
+    <string name="settings_test_alert">Fırtına İhbarını Test Et</string>
+    <string name="settings_test_sent">Test fırtına bildirimi gönderildi.</string>
+    <string name="settings_permission_denied">Bildirim izni kapalı. Android ayarlarından izin verin.</string>
+    <string name="settings_source_note">Veri kaynağı: Open-Meteo (10 m rüzgar, Avrupa/İstanbul) • Harita: OpenStreetMap</string>
+</resources>
